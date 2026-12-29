@@ -7,11 +7,12 @@ date" action, story-first About, services, designed **sample-menu cards**,
 a discreet gallery with lightbox, press + testimonials, process, FAQ, and an
 event enquiry form with date/guests/source fields.
 
-> **Starter, not launch-ready.** The persona ("Adrian Vale", New York),
-> menus, quotes and press claims are fictional placeholders demonstrating
-> structure. Replace everything in `src/data/site.ts` with the real chef's
-> material (with permissions) before launch — see **PLAN.md** for the full
-> roadmap, consent checklist and content shot-list.
+> **Starter, not launch-ready.** The chef is **Jasmin Zuri** — Kenyan by
+> origin, based in Uganda — with her own photo (`public/images/`) and her
+> "Chef Zuri" signature nametag (`public/nametag/`). Menus, story details,
+> press and testimonials in `src/data/site.ts` are structured placeholders
+> to be replaced with Jasmin's verified CV and permissioned material
+> before launch — see **PLAN.md** for the full roadmap and checklist.
 
 ## Page flow (single page, anchor nav)
 

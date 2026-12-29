@@ -18,7 +18,7 @@ const monaSans = Mona_Sans({
 export const metadata: Metadata = {
   title: `${chef.name} | ${chef.title}`,
   description:
-    "Private chef in New York for tasting-menu dinners, cocktail parties, corporate and family celebrations. Sample menus, services and gallery — check your date.",
+    "Jasmin Zuri is a Kenyan private chef based in Uganda — tasting menus, nyama choma celebrations, cocktail parties and family gatherings across East Africa. Sample menus, services and gallery — check your date.",
   // TODO: replace with the production domain when deployed.
   metadataBase: new URL("https://chef-portfolio.example.com"),
   openGraph: {

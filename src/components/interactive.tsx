@@ -74,7 +74,7 @@ export function SiteHeader() {
             {chef.name}
           </span>
           <span className="hidden text-[0.65rem] tracking-[0.3em] uppercase sm:inline">
-            Private Chef · NY
+            {chef.title}
           </span>
         </a>
 

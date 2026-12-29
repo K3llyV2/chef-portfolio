@@ -45,9 +45,9 @@ export default function Home() {
       <section id="top" className="relative bg-ink text-ivory">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=2400&auto=format&fit=crop"
-          alt="An elegantly set private dining table"
-          className="absolute inset-0 h-full w-full object-cover opacity-45"
+          src="/images/jasmin-chef-branded.jpg"
+          alt="Chef Jasmin Zuri at work in chef whites, with her Chef Zuri signature"
+          className="absolute inset-0 h-full w-full object-cover object-[center_20%] opacity-45"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-ink/70 via-ink/30 to-ink/80" />
         <div className="relative mx-auto flex min-h-[100svh] max-w-4xl flex-col items-center justify-center px-5 pt-28 pb-16 text-center">
@@ -61,7 +61,7 @@ export default function Home() {
           </blockquote>
 
           <h1 className="mt-12 text-sm font-normal tracking-[0.34em] uppercase md:text-base">
-            {chef.name} <span className="text-champagne">|</span> NY
+            {chef.heroMark}
           </h1>
           <p className="mt-4 max-w-xl text-base leading-relaxed text-ivory/85 md:text-lg">
             {chef.heroLine}
@@ -102,7 +102,7 @@ export default function Home() {
             <div>
               <p className="eyebrow text-bronze">About me</p>
               <h2 className="font-display mt-3 text-4xl leading-[1.08] font-light md:text-5xl">
-                Trained in Paris. At home in your kitchen.
+                From Kenya, cooking in Uganda.
               </h2>
               <p className="font-display mt-6 text-2xl leading-snug font-light text-neutral-800 italic">
                 {about.intro}
@@ -120,6 +120,13 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
+              {/* Her signature nametag, as used on jackets/aprons */}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={chef.signatureBlack}
+                alt="Chef Zuri signature nametag"
+                className="mt-8 w-56 -rotate-2"
+              />
             </div>
 
             <div className="relative mx-auto w-full max-w-md md:max-w-none">
@@ -328,8 +335,10 @@ export default function Home() {
       {/* ---------------- Footer ---------------- */}
       <footer className="bg-ink text-ivory">
         <div className="mx-auto flex max-w-6xl flex-col items-center gap-6 px-5 py-12 text-center md:px-8">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={chef.signatureWhite} alt="Chef Zuri signature" className="w-44 -rotate-2" />
           <p className="text-xs font-normal tracking-[0.34em] uppercase">
-            {chef.name} <span className="text-champagne">|</span> NY
+            {chef.heroMark}
           </p>
           <nav aria-label="Footer" className="flex flex-wrap justify-center gap-x-6 gap-y-2">
             {navLinks.map((l) => (
