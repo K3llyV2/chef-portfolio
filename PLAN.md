@@ -7,10 +7,12 @@ restraint: montclairchef.com — light condensed serif display type, light
 grotesque body text, wide-tracked uppercase micro-labels, champagne/bronze
 accents, anonymised credibility.
 
-> **Status:** planning + starter scaffold. The homepage in this repo already
-> demonstrates the core sections and interactions. Everything below is the
-> roadmap to a launch-ready site. All persona/copy/photo content is placeholder
-> fiction ("Adrian Vale") until the real chef's material is supplied.
+> **Status:** v2 premium starter built (Lena Goldin–inspired one-page flow,
+> elevated: sticky CTA header, hero CTA, designed sample-menu cards, own
+> gallery + lightbox, added Process/FAQ bands). Everything below remains the
+> roadmap to launch. All persona/copy/photo/press content is placeholder
+> fiction ("Adrian Vale") until the real chef's material is supplied and
+> permissioned.
 
 ---
 

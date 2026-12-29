@@ -1,203 +1,252 @@
 /**
- * Single source of truth for site content.
- * Replace the placeholder persona ("Adrian Vale") and copy with the real
- * chef's details — every section on the page reads from this file.
+ * Single source of truth for ALL site content.
+ *
+ * The persona below ("Adrian Vale", New York) is a fictional placeholder
+ * modelled on the reference structure of lenagoldinny.com. Replace every
+ * value here — name, story, menus, photos, press claims, testimonials —
+ * with the real chef's material before launch. Press/testimonial claims in
+ * particular must be true and permissioned (see PLAN.md §5).
  */
 
 export const chef = {
   name: "Adrian Vale",
   monogram: "AV",
-  title: "Private Chef for UHNW Households",
-  tagline: "Michelin-trained cooking, quietly run inside your home.",
-  availability: "Available for a full-time placement — Europe · US · Gulf",
-  bases: ["London", "South of France", "Dubai"],
-  email: "consultation@example.com",
-  whatsapp: "+44 7000 000000",
-  languages: ["English", "French"],
+  title: "Private Chef · New York",
+  heroLine: "Dinner parties, celebrations and quiet weeknights — cooked in your home, served like a restaurant.",
+  philosophy:
+    "A meal is never just a meal. It is how a house remembers that it gathered.",
+  availability: "Now booking — tastings & events, Tri-State · Hamptons · New Jersey",
+  email: "hello@adrianvale.example",
+  phone: "+1 (212) 555-0100",
+  instagram: "https://www.instagram.com/",
+  instagramHandle: "@adrianvale.chef",
+  locationLine: "New York, NY",
   stats: [
-    { value: "14 yrs", label: "in professional kitchens" },
-    { value: "3", label: "Michelin-starred kitchens trained in" },
-    { value: "40+", label: "households & estates served" },
-    { value: "6", label: "countries cooked in, land & sea" },
+    { value: "12+", label: "Years in professional kitchens" },
+    { value: "2–50", label: "Guests, from intimate to full-service" },
+    { value: "300+", label: "Private events cooked" },
+    { value: "48h", label: "Menu proposal turnaround" },
   ],
 };
 
-export const marqueeItems = [
-  "Michelin-trained",
-  "Full-time household chef",
-  "Multi-property & travel",
-  "Longevity & dietary programmes",
-  "NDA signed before introduction",
-  "Trial days arranged in your home",
-  "English · Français",
-];
-
-export type Course = {
-  course: string;
-  dish: string;
-  story: string;
-  pairing: string;
-  dietary: string[];
+export const about = {
+  heading: "About me",
+  intro:
+    "For more than a decade I have dedicated myself to creating something more than just a meal — an experience that brings people together and builds memories around a table.",
+  paragraphs: [
+    "My journey started in Paris, where I trained at Le Cordon Bleu and École Grégoire-Ferrandi, then worked alongside Michelin-starred chefs who taught me that great food is never just about flavour — it is precision, seasonality and care, repeated hundreds of times a week until it becomes instinct.",
+    "Now based in New York, I bring that same standard into your home: restaurant cooking without the restaurant — your kitchen, your guests, your table, and a host who gets to actually be present at it.",
+    "Everything is custom-built around the occasion: the people, the place, the season, the way you like to gather. I plan, shop, cook, serve and leave your kitchen exactly as I found it — spotless.",
+  ],
+  credentials: [
+    "Le Cordon Bleu & École Grégoire-Ferrandi, Paris",
+    "Michelin-starred kitchens — Paris & New York",
+    "NY Food Protection Certificate · ServSafe-aligned hygiene practice",
+    "Sommelier-collaborator network for wine pairing",
+  ],
+  portrait:
+    "https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?q=80&w=1200&auto=format&fit=crop",
+  inset:
+    "https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=80&w=1200&auto=format&fit=crop",
+  portraitAlt: "The chef plating a dish at a private dinner in New York",
+  insetAlt: "Cooking seasonal vegetables in a home kitchen",
 };
 
-export const tastingMenu: Course[] = [
+export const servicesIntro =
+  "Every event is an individual dining experience — refined, yet unexpected. My cuisine is shaped by constant travel, French training and the best seasonal produce New York offers, cooked with proper technique and leftovers-free planning. The full-service experience includes preparing, serving, explaining each course, and cleaning your kitchen until it looks exactly as it did before we arrived.";
+
+export const serviceFacts = [
+  "2 guests to a 50-person celebration",
+  "Your home, rental or venue kitchen",
+  "NY Tri-State · New Jersey · the Hamptons",
+  "Full clean-down included, always",
+];
+
+export type Service = { title: string; body: string };
+export const services: Service[] = [
   {
-    course: "To begin",
-    dish: "Hand-dived scallop, oscietra caviar, green apple & dill oil",
-    story:
-      "The kind of first course that tells a table what kind of chef is in the kitchen — restraint, seasonality, and produce treated with respect.",
-    pairing: "Chablis Premier Cru, or a zero-proof verjus spritz",
-    dietary: ["Gluten-free", "Pescatarian"],
+    title: "Tasting Menu",
+    body: "A multi-course culinary journey built around technique, product and presentation — surprising yet approachable, paced to your table, and narrated course by course if you'd like.",
   },
   {
-    course: "Family table",
-    dish: "Slow-roast lamb shoulder, salsa verde, smoked aubergine",
-    story:
-      "Weeknight food at the same standard as a celebration menu: one-pan ease for the family, plated properly when guests arrive.",
-    pairing: "Aged Rioja Gran Reserva",
-    dietary: ["Dairy-free option", "Batch-cook friendly"],
+    title: "Cocktail Party",
+    body: "Exquisite savoury and sweet canapés that complement any cocktail or wine party — passed fresh from the kitchen, replenished without interrupting conversation.",
   },
   {
-    course: "Longevity",
-    dish: "Miso-glazed black cod, charred greens, sesame & citrus beurre blanc",
-    story:
-      "Built with nutritionists for households on longevity protocols — high protein, low glycaemic load, no compromise on flavour.",
-    pairing: "Junmai daiginjo sake, served chilled",
-    dietary: ["High-protein", "Low-GI", "Omega-3 rich"],
-  },
-  {
-    course: "To finish",
-    dish: "Valrhona chocolate, olive oil, sea salt & espresso soil",
-    story:
-      "Dessert that closes a menu the way discretion closes a visit: memorable, precise, and never overstated.",
-    pairing: "Pedro Ximénez sherry, by the glass",
-    dietary: ["Vegetarian", "Can be made vegan"],
+    title: "Corporate & Family",
+    body: "Intimate working lunches, family celebrations and milestone dinners at the location most convenient for you — restaurant quality without leaving home or the office.",
   },
 ];
 
-export type Dish = {
-  title: string;
-  category: "Fine dining" | "Family dining" | "Longevity" | "Entertaining";
-  note: string;
-  place: string;
-  image: string;
+export const finalTouch = {
+  title: "Final touch",
+  body: "For your convenience, additional services can be arranged through trusted partners:",
+  items: ["Staffing & servers", "Sommelier wine pairing", "Dinnerware & glassware rental", "Floral arrangements", "Gift cards"],
 };
 
-export const gallery: Dish[] = [
+/* ------------------------------------------------------------------ */
+/* Sample menus — the portfolio centerpiece. Each category holds one
+   or two complete, previously-served style menus, presented like
+   printed restaurant menu cards.                                    */
+/* ------------------------------------------------------------------ */
+export type MenuCourse = { name: string; desc: string };
+export type SampleMenu = { id: string; title: string; occasion: string; courses: MenuCourse[] };
+export type MenuCategory = { label: string; blurb: string; menus: SampleMenu[] };
+
+export const menuCategories: MenuCategory[] = [
   {
-    title: "Cured sea trout, fennel & rye",
-    category: "Fine dining",
-    note: "A palate wakes up: citrus-cured, delicately spiced.",
-    place: "Private residence, London",
-    image:
-      "https://images.unsplash.com/photo-1551218808-94e220e084d2?q=80&w=1400&auto=format&fit=crop",
+    label: "Tasting",
+    blurb: "Multi-course menus, paced to your evening.",
+    menus: [
+      {
+        id: "tasting-1",
+        title: "Tasting Menu I",
+        occasion: "A spring dinner for eight · Manhattan",
+        courses: [
+          { name: "Chilled corn velouté", desc: "Butter-poached lobster · chive oil · smoked salt" },
+          { name: "Yellowfin tuna crudo", desc: "Avocado mousse · yuzu · finger lime · shiso" },
+          { name: "Handmade ricotta cappelletti", desc: "Sweet peas · parma crisp · aged parmesan emulsion" },
+          { name: "Herb-crusted rack of lamb", desc: "Saffron carrot purée · market vegetables · lamb jus" },
+          { name: "Vanilla bourbon cream puff", desc: "Salted caramel · espresso soil" },
+        ],
+      },
+      {
+        id: "tasting-2",
+        title: "Tasting Menu II",
+        occasion: "An autumn table for ten · Brooklyn",
+        courses: [
+          { name: "Cured sea trout", desc: "Beetroot cure · fennel · rye crumb · dill crème" },
+          { name: "Parmesan explosion raviolo", desc: "Porcini consommé · winter truffle · chive blossom" },
+          { name: "Duck à la figue", desc: "Glazed endive · duck-fat potatoes · fig jus" },
+          { name: "Aged comté & quince", desc: "Walnut bread · honeycomb" },
+          { name: "Dark chocolate nemesis", desc: "Olive oil · sea salt · crème fraîche ice cream" },
+        ],
+      },
+    ],
   },
   {
-    title: "Ember-cooked short rib, bone-marrow crumb",
-    category: "Fine dining",
-    note: "Twelve hours at low heat, finished over open flame.",
-    place: "Estate kitchen, Provence",
-    image:
-      "https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1400&auto=format&fit=crop",
+    label: "Canapés",
+    blurb: "Passed bites for cocktail hours and parties.",
+    menus: [
+      {
+        id: "cocktail-1",
+        title: "Cocktail Hour",
+        occasion: "A golden-hour reception for thirty · Hamptons",
+        courses: [
+          { name: "From the sea", desc: "Oyster with champagne mignonette · tuna tartare on wonton crisp · chilled corn bisque shooters" },
+          { name: "From the garden", desc: "Whipped ricotta & confit tomato crostini · pea & mint purée cups · crudités, romesco" },
+          { name: "Warm bites", desc: "Beef & bone-marrow sliders · parmesan gougères · wild mushroom arancini" },
+          { name: "Sweet finishers", desc: "Miniature crème brûlée · chocolate-dipped strawberries · lemon-olive oil madeleines" },
+        ],
+      },
+    ],
   },
   {
-    title: "Everyday grain bowl, tahini & soft herbs",
-    category: "Family dining",
-    note: "The weekday rotation children actually ask for again.",
-    place: "Family home, New York",
-    image:
-      "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=1400&auto=format&fit=crop",
+    label: "Buffet",
+    blurb: "Abundant, family-style service for larger gatherings.",
+    menus: [
+      {
+        id: "buffet-1",
+        title: "Harvest Buffet",
+        occasion: "A family celebration for forty · New Jersey",
+        courses: [
+          { name: "To start", desc: "Little gem caesar · burrata with heirloom tomatoes · grilled bread & whipped feta" },
+          { name: "Mains", desc: "Slow-roast lamb shoulder, salsa verde · cedar-plank salmon, miso glaze · wild mushroom risotto" },
+          { name: "Sides", desc: "Charred greens with sesame · duck-fat potatoes · shaved fennel & apple salad" },
+          { name: "Dessert table", desc: "Olive-oil cake · macerated plums · vanilla panna cotta" },
+        ],
+      },
+    ],
   },
   {
-    title: "Harvest table for sixteen",
-    category: "Entertaining",
-    note: "Family-style courses, service kept invisible.",
-    place: "Villa weekend, Mallorca",
-    image:
-      "https://images.unsplash.com/photo-1466978913421-501180b1ec36?q=80&w=1400&auto=format&fit=crop",
-  },
-  {
-    title: "Longevity lunch, built to a protocol",
-    category: "Longevity",
-    note: "Designed with the household's nutritionist, cooked to be craved.",
-    place: "Residence, Dubai",
-    image:
-      "https://images.unsplash.com/photo-1540189549336-e6e99c629fe0?q=80&w=1400&auto=format&fit=crop",
-  },
-  {
-    title: "The quiet theatre of service",
-    category: "Entertaining",
-    note: "Plated courses timed to conversation, never interrupting it.",
-    place: "Penthouse dinner, Mayfair",
-    image:
-      "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1400&auto=format&fit=crop",
+    label: "Brunch",
+    blurb: "Slow weekend mornings, properly cooked.",
+    menus: [
+      {
+        id: "brunch-1",
+        title: "Weekend Brunch",
+        occasion: "A birthday brunch for twelve · Upper West Side",
+        courses: [
+          { name: "To begin", desc: "Fresh pastries & breads · whipped ricotta, honey & thyme · seasonal fruit" },
+          { name: "Eggs & more", desc: "Soft-scrambled eggs with chives · smoked salmon & all the garnishes · potato & gruyère hash" },
+          { name: "From the griddle", desc: "Buttermilk pancakes · maple butter · candied bacon" },
+          { name: "Sweet & sips", desc: "Vanilla bean yogurt & berries · blood-orange mimosas · excellent coffee, constantly" },
+        ],
+      },
+    ],
   },
 ];
 
-export const services = [
-  {
-    title: "Full-time household chef",
-    body: "A permanent chef embedded in one household: daily family cooking, staff meals, larder management and a kitchen that runs itself.",
-  },
-  {
-    title: "Multi-property & travel chef",
-    body: "One chef across residences and seasons — menus, provisioning and handover notes travel with the family, not buried in one kitchen.",
-  },
-  {
-    title: "Health & nutrition chef",
-    body: "Longevity, medical and performance dietary programmes cooked alongside your nutritionist or physician — flavour first, protocol intact.",
-  },
-  {
-    title: "Trial days & short engagements",
-    body: "Cook in your kitchen before committing. A paid trial lets both sides judge fit the only honest way: at your table.",
-  },
+export type GalleryItem = { title: string; caption: string; image: string };
+export const gallery: GalleryItem[] = [
+  { title: "First courses, plated", caption: "Tasting menu for eight · Manhattan", image: "https://images.unsplash.com/photo-1551218808-94e220e084d2?q=80&w=1400&auto=format&fit=crop" },
+  { title: "The harvest table", caption: "Buffet service for forty · New Jersey", image: "https://images.unsplash.com/photo-1466978913421-501180b1ec36?q=80&w=1400&auto=format&fit=crop" },
+  { title: "Ember & smoke", caption: "Short rib, twelve hours low · Hamptons", image: "https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1400&auto=format&fit=crop" },
+  { title: "Garden lunch", caption: "Longevity menu, family style · Brooklyn", image: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=1400&auto=format&fit=crop" },
+  { title: "Before the guests arrive", caption: "Canapé hour, mise en place · Upper East Side", image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1400&auto=format&fit=crop" },
+  { title: "Late summer plate", caption: "Market vegetables, herb oil · private residence", image: "https://images.unsplash.com/photo-1540189549336-e6e99c629fe0?q=80&w=1400&auto=format&fit=crop" },
+  { title: "A proper Sunday plate", caption: "Slow-cooked, family style · Queens", image: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1400&auto=format&fit=crop" },
+  { title: "From the pass", caption: "Tasting courses, served in sequence · SoHo", image: "https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=1400&auto=format&fit=crop" },
 ];
 
-export const process = [
-  { n: "01", title: "Confidential consultation", body: "A short call about household rhythm, tastes, dietary needs and how the kitchen is actually used." },
-  { n: "02", title: "Trial cooking day", body: "One menu, cooked in your home, for your table. You judge the food; discretion is judged all day." },
-  { n: "03", title: "Second trial & introductions", body: "A return visit — different menu, meet the wider household, agree the working rhythm." },
-  { n: "04", title: "Agreement & start date", body: "Terms, salary structure and notice agreed directly. Start date set around the household's calendar." },
-  { n: "05", title: "Settling in, quietly", body: "Pantry systems, favourite dishes recorded, staff meals woven in — support continues beyond day one." },
+export const press = [
+  { name: "Gotham Magazine", note: "Named one of the best private chefs in NYC" },
+  { name: "TastingTable", note: "Featured profile — the traveling private chef" },
 ];
 
 export const testimonials = [
   {
     quote:
-      "Great selection of candidates is rare; rarer still is a chef the whole house trusts within a week. Ours did.",
-    role: "Director of Residences · NYC & Florida, US",
+      "I had Adrian cook for my mother's 75th birthday dinner in New York and we were all very impressed. He showed up on time, worked in an unknown kitchen with practically no direction, cooked a delicious five-course meal with flavours that surprised and delighted — and cleaned up completely, as promised.",
+    role: "Nicole M. · Manhattan, NY",
   },
   {
     quote:
-      "Cooking at Michelin level, and the children ask for seconds. That combination is the entire job.",
-    role: "Private household · London, UK",
+      "Amazing food. I left everything to Adrian and he listened carefully to what we wanted. It was perfect, special, and I would book him again tomorrow without hesitation. Thank you!",
+    role: "Mark H. · Brooklyn, NY",
   },
   {
     quote:
-      "Discreet, calm, invisible when service matters — and unforgettable when it should be noticed.",
-    role: "Estate manager · South of France",
+      "The canapés disappeared as fast as they were passed, and the kitchen was spotless when he left. Our guests are still talking about the corn bisque shooters.",
+    role: "A birthday reception host · Hamptons, NY",
   },
+];
+
+export const process = [
+  { n: "01", title: "Tell me about the event", body: "Date, guests, occasion, tastes and dietary needs — five minutes on the form below or a short call." },
+  { n: "02", title: "Menu proposal", body: "Within 48 hours you'll receive a custom menu and a clear, all-in quote. Tweaks welcome." },
+  { n: "03", title: "Event day", body: "I arrive early, cook, serve and narrate if you'd like — and leave your kitchen exactly as I found it." },
+  { n: "04", title: "Afterglow", body: "Leftovers packed, recipes shared on request, and priority rebooking for your next occasion." },
 ];
 
 export const faqs = [
   {
-    q: "Are you open to an NDA before any introduction?",
-    a: "Yes — always. Confidentiality is agreed in writing before household details, schedules or locations are shared.",
+    q: "How far in advance should I book?",
+    a: "Two to three weeks is comfortable for most events; weekends in peak season fill faster. Short-notice dates are sometimes possible — ask, and I'll be honest about what's feasible.",
   },
   {
-    q: "How does a trial day work?",
-    a: "You choose the menu direction (or commission one), I cook in your kitchen for your household, and the day rate is agreed in advance. Most families book a second trial with a different menu.",
+    q: "Do you cook in my kitchen, with my equipment?",
+    a: "Yes — that's the point. I work in unknown kitchens daily and bring specialty tools, serving ware coordination and a calm, self-sufficient setup. If something specific is essential, we'll plan for it together.",
   },
   {
-    q: "Which dietary programmes can you cook to?",
-    a: "Longevity and performance protocols, medical diets (coeliac, renal, diabetic-friendly), allergies and intolerances — always in coordination with your nutritionist or physician, never instead of them.",
+    q: "Can you handle dietary requirements?",
+    a: "Happily — vegetarian and vegan menus, gluten-free, halal-conscious preparation, allergies and medical diets, coordinated with your household's needs. Tell me on the form and every course is built accordingly.",
   },
   {
-    q: "Do you travel between properties?",
-    a: "Yes. Multi-residence households get consistent menus, provisioning lists and kitchen handover notes so every home runs the same way, whichever one you are in.",
+    q: "What does it cost?",
+    a: "Every menu is quoted all-in (shopping, cooking, service and clean-down) based on guests, courses and season. As a guide, tasting menus for eight typically start where a fine-dining dinner for eight would — you'll never be surprised by add-ons.",
   },
   {
-    q: "What does a full-time private chef cost?",
-    a: "It depends on market, hours and live-in/out arrangements. Indicative ranges are discussed openly on the first call, specific to your city — no surprises after the trial.",
+    q: "How far do you travel?",
+    a: "The NY Tri-State area, New Jersey and the Hamptons are home turf. Further travel is happily arranged for the right occasion — mention it in your message.",
   },
+];
+
+export const navLinks = [
+  { label: "About", href: "#about" },
+  { label: "Services", href: "#services" },
+  { label: "Sample Menus", href: "#menus" },
+  { label: "Gallery", href: "#gallery" },
+  { label: "Testimonials", href: "#testimonials" },
+  { label: "Contact", href: "#contact" },
 ];

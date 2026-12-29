@@ -16,14 +16,14 @@ const monaSans = Mona_Sans({
 });
 
 export const metadata: Metadata = {
-  title: `${chef.name} — ${chef.title}`,
+  title: `${chef.name} | ${chef.title}`,
   description:
-    "Private chef for UHNW households. Michelin-trained, discreet, available for full-time placements across Europe, the US and the Gulf. Trial days arranged in your home.",
+    "Private chef in New York for tasting-menu dinners, cocktail parties, corporate and family celebrations. Sample menus, services and gallery — check your date.",
   // TODO: replace with the production domain when deployed.
   metadataBase: new URL("https://chef-portfolio.example.com"),
   openGraph: {
-    title: `${chef.name} — ${chef.title}`,
-    description: chef.tagline,
+    title: `${chef.name} | ${chef.title}`,
+    description: chef.heroLine,
     type: "website",
   },
 };

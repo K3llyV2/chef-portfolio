@@ -1,24 +1,29 @@
 # chef-portfolio
 
-A premium portfolio website for a **private chef serving UHNW households** —
-discreet, editorial, typography-led (inspired by montclairchef.com: light
-serif display type, light grotesque body, wide-tracked uppercase labels,
-champagne/bronze accents).
+A premium one-page portfolio website for a **private chef**, modelled on the
+flow of [lenagoldinny.com](https://www.lenagoldinny.com/) and elevated:
+sticky header with pinned CTA, a quote-led hero with a clear "Check your
+date" action, story-first About, services, designed **sample-menu cards**,
+a discreet gallery with lightbox, press + testimonials, process, FAQ, and an
+event enquiry form with date/guests/source fields.
 
-> **Planning starter.** Persona ("Adrian Vale"), copy and photography are
-> placeholders. The full feature plan, creative twists and content checklist
-> are in **[PLAN.md](./PLAN.md)**.
+> **Starter, not launch-ready.** The persona ("Adrian Vale", New York),
+> menus, quotes and press claims are fictional placeholders demonstrating
+> structure. Replace everything in `src/data/site.ts` with the real chef's
+> material (with permissions) before launch — see **PLAN.md** for the full
+> roadmap, consent checklist and content shot-list.
 
-## What's already built
+## Page flow (single page, anchor nav)
 
-- Next.js (App Router) + TypeScript + Tailwind CSS v4 homepage demonstrating:
-  availability-beacon hero with oversized serif type, credentials marquee,
-  **interactive tasting-menu portfolio**, filterable discreet dish gallery,
-  services, 5-step engagement process, anonymised testimonials, FAQ accordion,
-  and a **"household brief"** consultation form (demo — see below).
-- All content lives in one editable file: `src/data/site.ts`.
-- Fonts via `next/font/google`: Mona Sans (body) + Cormorant Garamond
-  (display stand-in for the commercial Beautique Display).
+1. **Hero** — philosophy quote, name, specialty, availability, dual CTA, stats
+2. **About** — Paris training → Michelin kitchens → New York; portrait + inset photo, credentials list
+3. **Services** — Tasting Menu / Cocktail Party / Corporate & Family + "Final Touch" add-ons strip; guest-count & geography facts as chips
+4. **Sample Menus** — tabbed categories (Tasting ×2, Canapés, Buffet, Brunch), each a printed-menu style card
+5. **Gallery** — own captioned photos with keyboard-friendly lightbox; Instagram link secondary
+6. **Testimonials** — press line (Gotham Magazine / TastingTable placeholders) above guest quotes signed by name + area
+7. **Process** — Enquiry → Menu proposal (48h) → Event day → Afterglow
+8. **FAQ** — booking lead time, your-kitchen questions, dietary, cost guidance, travel
+9. **Contact** — "Check your date" form: name, email, event date, occasion, guests/location, message, "How did you hear about us?" radios
 
 ## Run it
 
@@ -31,16 +36,16 @@ npm run lint
 
 ## Make it the chef's real site
 
-1. Edit `src/data/site.ts` — name, title, availability, stats, menu, gallery,
-   services, process, testimonials, FAQs, contact details.
-2. Replace Unsplash placeholder images with the chef's own photography
-   (put files in `public/`, keep captions discretion-safe — see PLAN.md §5/§6).
-3. Wire `BriefForm` (`src/components/interactive.tsx`) to a real endpoint
-   (Resend route handler recommended) — it currently only shows a demo
-   confirmation and sends nothing.
-4. Set the production domain in `src/app/layout.tsx` (`metadataBase`).
-5. Deploy (Vercel recommended).
+1. Edit **`src/data/site.ts`** — every section reads from this one file.
+2. Replace Unsplash placeholder photos with the chef's own (keep captions
+   discretion-safe: no client names/addresses/faces without consent).
+3. Verify/remove placeholder press & testimonial claims.
+4. Wire `DateForm` (`src/components/interactive.tsx`) to a real endpoint
+   (Resend route recommended) — currently demo-only, sends nothing.
+5. Set the production domain in `src/app/layout.tsx` (`metadataBase`).
+6. Deploy (Vercel recommended).
 
 ## Stack
 
-Next.js 16 · React 19 · TypeScript · Tailwind CSS v4 · ESLint
+Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS v4 ·
+`next/font/google` (Cormorant Garamond display + Mona Sans body)
