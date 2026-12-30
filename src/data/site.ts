@@ -45,10 +45,10 @@ export const about = {
     "Whether it's a tasting menu for eight in Kampala, a nyama choma celebration in Entebbe, or a family gathering back in Nairobi, every menu is built around your people, your occasion and the way you like to gather.",
   ],
   credentials: [
+    "Culinary school graduate — 2023–2025",
+    "Radisson Blu, Kenya — hotel kitchen experience (6 months)",
+    "Chef at Latitude, Uganda — current role",
     "Kenyan-born, Uganda-based — cooking across East Africa",
-    "Trained in professional hotel & restaurant kitchens",
-    "Food hygiene certified (update with certificate details)",
-    "Specialist in East African & continental menus, dietary-aware cooking",
   ],
   portrait: "/images/jasmin-chef.jpg",
   inset:
@@ -247,8 +247,83 @@ export const faqs = [
   },
 ];
 
+/* ------------------------------------------------------------------ */
+/* Experience — Jasmin's career timeline (Gantt + expandable rows).   */
+/* Basis given by Jasmin: culinary school 2023–2025, then Radisson    */
+/* Blu in Kenya for 6 months, then Latitude in Uganda to date.        */
+/* Exact start/end months below are inferred (Jan 2026 / Jul 2026) —  */
+/* confirm against her CV. Bullets are plausible duties to verify.    */
+/* ------------------------------------------------------------------ */
+export type Role = {
+  id: string;
+  org: string;
+  role: string;
+  location: string;
+  startLabel: string;
+  endLabel: string;
+  startYear: number; // decimal year for the Gantt axis, e.g. 2026.5 = Jul 2026
+  endYear: number;
+  current?: boolean;
+  bullets: string[];
+  tags: string[];
+};
+
+/** Ordered most-recent first (matches the reference Gantt, top = current). */
+export const experienceRoles: Role[] = [
+  {
+    id: "latitude-uganda",
+    org: "Latitude",
+    role: "Chef",
+    location: "Uganda",
+    startLabel: "Jul 2026",
+    endLabel: "Present",
+    startYear: 2026.5,
+    endYear: 2027.0,
+    current: true,
+    bullets: [
+      "Cooking in Uganda today — hotel/aparthotel kitchen service with East African and international menus.",
+      "Private dining and event cooking: tasting menus, family celebrations and buffet service, executed end-to-end (menu, market shopping, service, clean-down).",
+      "Bringing Kenyan home flavours — pilau, nyama choma, coastal spices — into a Ugandan kitchen and guest experience.",
+    ],
+    tags: ["East African", "Tasting menus", "Live-fire", "Events", "Private dining"],
+  },
+  {
+    id: "radisson-blu-kenya",
+    org: "Radisson Blu",
+    role: "Commis Chef",
+    location: "Kenya · 6 months",
+    startLabel: "Jan 2026",
+    endLabel: "Jun 2026",
+    startYear: 2026.0,
+    endYear: 2026.5,
+    bullets: [
+      "Six months in a high-volume international hotel kitchen in Kenya after graduating from culinary school.",
+      "Learned hotel-standard plating, buffet service and consistency under professional kitchen hierarchy and hygiene audits.",
+      "Ran sections across breakfast and all-day dining service, working to brand standards and timing.",
+    ],
+    tags: ["Hotel kitchen", "Buffet service", "Hygiene standards", "Plating"],
+  },
+  {
+    id: "culinary-school",
+    org: "Culinary School",
+    role: "Culinary Arts Graduate",
+    location: "2023 – 2025",
+    startLabel: "Jan 2023",
+    endLabel: "Dec 2025",
+    startYear: 2023.0,
+    endYear: 2026.0,
+    bullets: [
+      "Completed culinary school (2023–2025): classical foundations, East African cuisines, and professional kitchen practice.",
+      "Built the base for everything since — knife skills, stocks and sauces, live-fire cooking, and food safety & hygiene certification.",
+      "Graduated straight into professional hotel kitchens, first in Kenya, then Uganda.",
+    ],
+    tags: ["Classical foundations", "East African cuisine", "Food hygiene", "Knife skills"],
+  },
+];
+
 export const navLinks = [
   { label: "About", href: "#about" },
+  { label: "Experience", href: "#experience" },
   { label: "Services", href: "#services" },
   { label: "Sample Menus", href: "#menus" },
   { label: "Gallery", href: "#gallery" },

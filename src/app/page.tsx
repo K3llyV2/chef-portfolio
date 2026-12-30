@@ -6,6 +6,7 @@ import {
   Reveal,
   SiteHeader,
 } from "@/components/interactive";
+import { Experience } from "@/components/experience";
 import {
   about,
   chef,
@@ -143,6 +144,33 @@ export default function Home() {
             </div>
           </div>
         </Reveal>
+      </section>
+
+      {/* ---------------- Experience — Gantt timeline + expandable roles ---------------- */}
+      <section id="experience" className="border-y border-line bg-white">
+        <div className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
+          <Reveal>
+            <div className="flex flex-wrap items-end justify-between gap-4">
+              <div>
+                <p className="eyebrow text-bronze">The journey so far</p>
+                <h2 className="font-display mt-3 text-4xl leading-[1.05] font-light tracking-[0.06em] uppercase md:text-5xl">
+                  Experience
+                </h2>
+              </div>
+              <p className="text-[0.68rem] tracking-[0.18em] text-muted uppercase">
+                Culinary school → Kenya → Uganda
+              </p>
+            </div>
+            <p className="mt-6 max-w-2xl leading-relaxed text-neutral-700">
+              From classroom to a Kenyan hotel kitchen, and now cooking in
+              Uganda — select any bar or role to read what each chapter
+              involved.
+            </p>
+            <div className="mt-12">
+              <Experience />
+            </div>
+          </Reveal>
+        </div>
       </section>
 
       {/* ---------------- Services — blush band, 3 columns + final touch ---------------- */}
