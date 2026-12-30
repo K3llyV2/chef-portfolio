@@ -42,25 +42,30 @@ export default function Home() {
     <>
       <SiteHeader />
 
-      {/* ---------------- Hero — one photo, one quote. Nothing else. ---------------- */}
-      <section id="top" className="relative min-h-[100svh] bg-[#dfe9ec]">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={chef.heroImage}
-          alt="A plated dish by Chef Jasmin Zuri, served on a wooden board"
-          className="absolute inset-0 h-full w-full object-cover"
-        />
-        {/* Soft fade only on small screens, where the crop tightens and the quote needs a calm patch */}
-        <div aria-hidden className="absolute inset-x-0 bottom-0 h-44 bg-gradient-to-t from-[#e3edef]/90 to-transparent md:hidden" />
+      {/* ---------------- Hero — photo one side, one quirky quote beside it. Nothing else. ---------------- */}
+      <section id="top" className="grid min-h-[100svh] bg-ivory md:grid-cols-2">
+        {/* Quote panel (left on desktop, below the photo on mobile) */}
+        <div className="order-2 flex items-center justify-center bg-ink px-6 py-16 md:order-1 md:px-12 md:py-0 md:pt-20">
+          <blockquote className="max-w-md text-center md:text-left">
+            <span aria-hidden className="mx-auto mb-8 block h-px w-12 bg-champagne md:mx-0" />
+            <p className="text-[1.7rem] leading-snug font-light text-ivory md:text-4xl md:leading-snug">
+              “{chef.heroQuote}”
+            </p>
+            <footer className="mt-5 text-sm text-ivory/60 italic">— {chef.heroQuoteBy}</footer>
+          </blockquote>
+        </div>
+
+        {/* Photo (right on desktop, top on mobile) */}
+        <div className="relative order-1 min-h-[54svh] md:order-2 md:min-h-full">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={chef.heroImage}
+            alt="Chef Jasmin Zuri smiling, between services"
+            className="absolute inset-0 h-full w-full object-cover object-[center_22%]"
+          />
+        </div>
+
         <h1 className="sr-only">Jasmin Zuri — Private Chef · Uganda</h1>
-        <blockquote className="absolute right-6 bottom-12 max-w-xs text-right sm:right-10 md:right-16 md:bottom-12 md:max-w-sm">
-          <p className="text-xl leading-snug font-light text-ink [text-shadow:0_1px_14px_rgba(255,255,255,0.95),0_0_4px_rgba(255,255,255,0.95)] md:text-[1.55rem] md:leading-snug">
-            “{chef.philosophy}”
-          </p>
-          <footer className="mt-3 text-sm text-ink/70 [text-shadow:0_1px_10px_rgba(255,255,255,0.95)]">
-            — Jasmin Zuri
-          </footer>
-        </blockquote>
       </section>
 
       {/* ---------------- About — story left, portrait right ---------------- */}

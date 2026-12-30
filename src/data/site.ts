@@ -25,8 +25,9 @@ export const chef = {
   instagram: "https://www.instagram.com/",
   instagramHandle: "@chef.zuri",
   locationLine: "Kampala, Uganda",
-  heroImage:
-    "https://images.unsplash.com/photo-1547592180-85f173990554?q=80&w=2400&auto=format&fit=crop",
+  heroImage: "/images/jasmin-hero.jpg",
+  heroQuote: "People who love to eat are always the best kind of people.",
+  heroQuoteBy: "Julia Child",
   signatureWhite: "/nametag/chef-zuri-white.png",
   signatureBlack: "/nametag/chef-zuri-black.png",
   stats: [
@@ -52,11 +53,10 @@ export const about = {
     "Chef at Latitude, Uganda — current role",
     "Kenyan-born, Uganda-based — cooking across East Africa",
   ],
-  portrait: "/images/jasmin-chef.jpg",
-  inset:
-    "https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=80&w=1200&auto=format&fit=crop",
-  portraitAlt: "Chef Jasmin Zuri at work in a restaurant kitchen, in chef whites",
-  insetAlt: "Cooking seasonal market vegetables in a home kitchen",
+  portrait: "/images/jasmin-close.jpg",
+  inset: "/images/jasmin-chef.jpg",
+  portraitAlt: "Chef Jasmin Zuri smiling in a mirror selfie, wearing glasses",
+  insetAlt: "Chef Jasmin Zuri at work in chef whites in a restaurant kitchen",
 };
 
 export const servicesIntro =
@@ -183,15 +183,21 @@ export const menuCategories: MenuCategory[] = [
   },
 ];
 
-export type GalleryItem = { title: string; caption: string; image: string };
+export type GalleryItem = {
+  title: string;
+  caption: string;
+  image: string;
+  /** Portrait photos: keep the face in the square crop */
+  portrait?: boolean;
+};
 export const gallery: GalleryItem[] = [
+  { title: "Chef Jasmin, between services", caption: "Off the pass · Kampala", image: "/images/jasmin-hero.jpg", portrait: true },
+  { title: "Varsity days", caption: "Off duty — still hungry", image: "/images/jasmin-varsity.jpg", portrait: true },
+  { title: "Mirror check, chef-approved", caption: "Ready for service", image: "/images/jasmin-close.jpg", portrait: true },
   { title: "First courses, plated", caption: "Tasting menu for eight · Entebbe", image: "https://images.unsplash.com/photo-1551218808-94e220e084d2?q=80&w=1400&auto=format&fit=crop" },
   { title: "The harvest table", caption: "Buffet celebration for forty · Jinja", image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=1400&auto=format&fit=crop" },
   { title: "Ember & smoke", caption: "Nyama choma, low and slow · Kampala", image: "https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1400&auto=format&fit=crop" },
   { title: "Garden lunch", caption: "Family-style lunch · Nairobi", image: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=1400&auto=format&fit=crop" },
-  { title: "Before the guests arrive", caption: "Canapé hour, mise en place · Kololo, Kampala", image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1400&auto=format&fit=crop" },
-  { title: "Late summer plate", caption: "Market vegetables, herb oil · private residence", image: "https://images.unsplash.com/photo-1547592180-85f173990554?q=80&w=1400&auto=format&fit=crop" },
-  { title: "A proper Sunday plate", caption: "Slow-cooked, family style · private home", image: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1400&auto=format&fit=crop" },
   { title: "From the pass", caption: "Tasting courses, served in sequence · Munyonyo", image: "https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=1400&auto=format&fit=crop" },
 ];
 

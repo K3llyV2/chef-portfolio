@@ -276,7 +276,9 @@ export function Gallery() {
               src={item.image}
               alt={item.title}
               loading="lazy"
-              className="aspect-square w-full object-cover transition-transform duration-700 group-hover:scale-105"
+              className={`aspect-square w-full object-cover transition-transform duration-700 group-hover:scale-105 ${
+                item.portrait ? "object-[center_18%]" : "object-center"
+              }`}
             />
             <span className="absolute inset-x-0 bottom-0 translate-y-2 bg-gradient-to-t from-ink/80 to-transparent p-3 pt-8 opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
               <span className="block text-xs tracking-wide text-ivory">{item.caption}</span>
