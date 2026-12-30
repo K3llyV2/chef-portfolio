@@ -42,58 +42,25 @@ export default function Home() {
     <>
       <SiteHeader />
 
-      {/* ---------------- Hero — quote first, name, then CTA ---------------- */}
-      <section id="top" className="relative bg-ink text-ivory">
+      {/* ---------------- Hero — one photo, one quote. Nothing else. ---------------- */}
+      <section id="top" className="relative min-h-[100svh] bg-[#dfe9ec]">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/images/jasmin-chef-branded.jpg"
-          alt="Chef Jasmin Zuri at work in chef whites, with her Chef Zuri signature"
-          className="absolute inset-0 h-full w-full object-cover object-[center_20%] opacity-45"
+          src={chef.heroImage}
+          alt="A plated dish by Chef Jasmin Zuri, served on a wooden board"
+          className="absolute inset-0 h-full w-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-ink/70 via-ink/30 to-ink/80" />
-        <div className="relative mx-auto flex min-h-[100svh] max-w-4xl flex-col items-center justify-center px-5 pt-28 pb-16 text-center">
-          <p className="eyebrow flex items-center gap-3 text-champagne">
-            <span className="inline-block h-1.5 w-1.5 rounded-full bg-emerald-300" aria-hidden />
-            {chef.availability}
-          </p>
-
-          <blockquote className="font-display mt-10 max-w-3xl text-4xl leading-[1.15] font-light italic md:text-6xl">
+        {/* Soft fade only on small screens, where the crop tightens and the quote needs a calm patch */}
+        <div aria-hidden className="absolute inset-x-0 bottom-0 h-44 bg-gradient-to-t from-[#e3edef]/90 to-transparent md:hidden" />
+        <h1 className="sr-only">Jasmin Zuri — Private Chef · Uganda</h1>
+        <blockquote className="absolute right-6 bottom-12 max-w-xs text-right sm:right-10 md:right-16 md:bottom-12 md:max-w-sm">
+          <p className="text-xl leading-snug font-light text-ink [text-shadow:0_1px_14px_rgba(255,255,255,0.95),0_0_4px_rgba(255,255,255,0.95)] md:text-[1.55rem] md:leading-snug">
             “{chef.philosophy}”
-          </blockquote>
-
-          <h1 className="mt-12 text-sm font-normal tracking-[0.34em] uppercase md:text-base">
-            {chef.heroMark}
-          </h1>
-          <p className="mt-4 max-w-xl text-base leading-relaxed text-ivory/85 md:text-lg">
-            {chef.heroLine}
           </p>
-
-          <div className="mt-10 flex flex-wrap justify-center gap-4">
-            <a
-              href="#contact"
-              className="bg-ivory px-9 py-3.5 text-[0.72rem] tracking-[0.24em] text-ink uppercase transition-colors hover:bg-champagne"
-            >
-              Check your date
-            </a>
-            <a
-              href="#menus"
-              className="border border-ivory/60 px-9 py-3.5 text-[0.72rem] tracking-[0.24em] uppercase transition-colors hover:border-champagne hover:text-champagne"
-            >
-              View sample menus
-            </a>
-          </div>
-
-          <dl className="mt-16 grid w-full grid-cols-2 gap-6 border-t border-white/15 pt-8 md:grid-cols-4">
-            {chef.stats.map((s) => (
-              <div key={s.label}>
-                <dd className="font-display text-3xl font-light md:text-4xl">{s.value}</dd>
-                <dt className="mt-1 text-[0.65rem] tracking-[0.16em] text-ivory/65 uppercase">
-                  {s.label}
-                </dt>
-              </div>
-            ))}
-          </dl>
-        </div>
+          <footer className="mt-3 text-sm text-ink/70 [text-shadow:0_1px_10px_rgba(255,255,255,0.95)]">
+            — Jasmin Zuri
+          </footer>
+        </blockquote>
       </section>
 
       {/* ---------------- About — story left, portrait right ---------------- */}

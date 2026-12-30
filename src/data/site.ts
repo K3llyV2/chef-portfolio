@@ -25,6 +25,8 @@ export const chef = {
   instagram: "https://www.instagram.com/",
   instagramHandle: "@chef.zuri",
   locationLine: "Kampala, Uganda",
+  heroImage:
+    "https://images.unsplash.com/photo-1547592180-85f173990554?q=80&w=2400&auto=format&fit=crop",
   signatureWhite: "/nametag/chef-zuri-white.png",
   signatureBlack: "/nametag/chef-zuri-black.png",
   stats: [
